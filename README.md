@@ -51,3 +51,16 @@ MIT © ricky8848
 ---
 
 **Keywords**: github sponsors fee, github sponsors fees, sponsors processing fee, github sponsors cost, fee-swap bug, github sponsors overcharged
+
+
+## 💝 支持这个项目 (Support This Project)
+
+如果这个项目帮到了你，欢迎扫码支持开发者：
+
+**支付宝 (Alipay):**
+![支付宝收款码](payment-qrcodes/alipay.png)
+
+**微信支付 (WeChat Pay):**
+![微信收款码](payment-qrcodes/wechat.png)
+
+*0% 平台手续费 - 直接支持开源开发者*
